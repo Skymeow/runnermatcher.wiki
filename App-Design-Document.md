@@ -22,7 +22,7 @@ Welcome to the runnermatcher wiki!
 
 #### Objective
 [explain the goal of the app]
-find running patterns around you based on your GEO location, after login, you will see a page with other users' info like age, picture, expected running mile, running type:(jog, speed training, sprint, escalating training)
+find running partners around you based on your GEO location, after login, you will see a page with other users' info like age, picture, expected running mile, running type:(jog, speed training, sprint, escalating training)
 .Swipe right if you want to join the user for a run, and if you are matched with the user, you'll see a suggested bar near to you guys' midpoint, and you can live chat to work on the detail.
 
 
