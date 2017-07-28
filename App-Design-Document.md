@@ -40,11 +40,22 @@ I can chat with the matched user.
 ### Technical
 
 #### Screens
-* [list the different screens used in the app]
-Login/signUp screen(For user profile: has picture chosen from library or take a photo function)->createusername->swipe page->midpoint bar pop out modal->live chat
+* Login/signUp screen
+* create profile
+(1. upload pic: has picture chosen from library or take a photo function,
+2. gender : Men, Women, no-binary,
+3. username,
+4. running miles,
+7. age
+5. Bio,
+6. setting (show runners based on chosen gender)
+)
+* swipe page With collapsable profile under image cell.
+* if matched: midpoint bar pop out modal
+* live chat
 
 #### External services
-* [list which APIs or external services will your app use?]
+
 Firebase
 1. Used to handle user info and data storage.
 2. Used to handle user authentication.
@@ -76,8 +87,16 @@ Create Username VC, LoginViewController, UserdetailViewController, SwipePageView
 User, bar
 #### Data models
 * [list all Firebase data models your app will need]
-User: uid, username, profile pic, age, location(current Geolocatioin), accepted, ignored
-RunningInfo: useruid, miles, type, time(daytime/nighttime)
+* User: uid, username, pic, picHeight, age, running miles 
+* Location
+* matched: followerUid, ismatched: true
+* matcher: followeeUid, ismatched: true
+* profile Bio 
+
+#### Services
+* User
+* Location
+* Match
 
 [Back to top ^](#)
 
